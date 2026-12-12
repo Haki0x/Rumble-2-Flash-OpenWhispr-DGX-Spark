@@ -11,6 +11,17 @@
   <a href="https://github.com/devopsfortunato/Rumble-2-Flash-OpenWhispr-DGX-Spark/releases/latest"><img src="https://img.shields.io/github/v/release/devopsfortunato/Rumble-2-Flash-OpenWhispr-DGX-Spark?display_name=tag&amp;sort=semver" alt="Latest Release"></a>
 </p>
 
+<p align="center">
+  <a href="https://huggingface.co/devopsfortunato"><img src="https://img.shields.io/badge/Hugging%20Face-Models-FFD21E?style=for-the-badge&amp;logo=huggingface&amp;logoColor=white" alt="Hugging Face models"></a>
+  <a href="https://ko-fi.com/devopsfortunato"><img src="https://img.shields.io/badge/Ko--fi-Support%20my%20work-FF5E5B?style=for-the-badge&amp;logo=ko-fi&amp;logoColor=white" alt="Support my work on Ko-fi"></a>
+  <a href="https://x.com/devopsfortunato"><img src="https://img.shields.io/badge/X-%40devopsfortunato-000000?style=for-the-badge&amp;logo=x&amp;logoColor=white" alt="Follow @devopsfortunato on X"></a>
+</p>
+
+<p align="center">
+  <a href="https://alfonsofortunato.com/"><img src="https://img.shields.io/badge/Website-alfonsofortunato.com-111111?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white" alt="Website of Alfonso Fortunato"></a>
+  <a href="mailto:fortunato.alfonso@proton.me"><img src="https://img.shields.io/badge/Email-fortunato.alfonso%40proton.me-6D4AFF?style=for-the-badge&amp;logo=protonmail&amp;logoColor=white" alt="Email Alfonso Fortunato"></a>
+</p>
+
 Host **[Reson8/Rumble-2-Flash](https://huggingface.co/Reson8/Rumble-2-Flash)** (0.5B parameters, `Qwen3ASRForConditionalGeneration`, 45 languages, Apache 2.0) on an **NVIDIA DGX Spark** or **any NVIDIA CUDA GPU machine** (it needs only ~1 GiB of VRAM), then point **[OpenWhispr](https://github.com/OpenWhispr/openwhispr)** on your desktop (Windows, macOS or Linux) straight at `http://<server-ip>:8104/v1` for **100% self-hosted dictation, file uploads and live meeting Note Recording**. No cloud calls and no gateway are required.
 
 - **Model (`Reson8/Rumble-2-Flash`, rev `92ec9141`):**
