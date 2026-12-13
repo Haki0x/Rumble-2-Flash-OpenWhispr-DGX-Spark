@@ -1,20 +1,20 @@
 <h1 align="center">Rumble-2-Flash + OpenWhispr</h1>
 
 <p align="center">
-  <sub>by <a href="https://github.com/devopsfortunato">devopsfortunato</a></sub>
+  <sub>by <a href="https://github.com/Haki0x">Haki0x</a></sub>
   <br>
   <sub><b>Reson8/Rumble-2-Flash</b> (0.5B Qwen3-ASR · 45 languages · ~1 GiB VRAM) on a DGX Spark or any NVIDIA CUDA GPU · <b>OpenWhispr Desktop</b> 100% local voice &amp; live meetings</sub>
 </p>
 
 <p align="center">
-  <a href="https://github.com/devopsfortunato/Rumble-2-Flash-OpenWhispr-DGX-Spark/actions/workflows/ci.yml"><img src="https://github.com/devopsfortunato/Rumble-2-Flash-OpenWhispr-DGX-Spark/actions/workflows/ci.yml/badge.svg?branch=main" alt="CI"></a>
-  <a href="https://github.com/devopsfortunato/Rumble-2-Flash-OpenWhispr-DGX-Spark/releases/latest"><img src="https://img.shields.io/github/v/release/devopsfortunato/Rumble-2-Flash-OpenWhispr-DGX-Spark?display_name=tag&amp;sort=semver" alt="Latest Release"></a>
+  <a href="https://github.com/Haki0x/Rumble-2-Flash-OpenWhispr-DGX-Spark/actions/workflows/ci.yml"><img src="https://github.com/Haki0x/Rumble-2-Flash-OpenWhispr-DGX-Spark/actions/workflows/ci.yml/badge.svg?branch=main" alt="CI"></a>
+  <a href="https://github.com/Haki0x/Rumble-2-Flash-OpenWhispr-DGX-Spark/releases/latest"><img src="https://img.shields.io/github/v/release/Haki0x/Rumble-2-Flash-OpenWhispr-DGX-Spark?display_name=tag&amp;sort=semver" alt="Latest Release"></a>
 </p>
 
 <p align="center">
-  <a href="https://huggingface.co/devopsfortunato"><img src="https://img.shields.io/badge/Hugging%20Face-Models-FFD21E?style=for-the-badge&amp;logo=huggingface&amp;logoColor=white" alt="Hugging Face models"></a>
+  <a href="https://huggingface.co/Haki0x"><img src="https://img.shields.io/badge/Hugging%20Face-Models-FFD21E?style=for-the-badge&amp;logo=huggingface&amp;logoColor=white" alt="Hugging Face models"></a>
   <a href="https://ko-fi.com/haki0x"><img src="https://img.shields.io/badge/Ko--fi-Support%20my%20work-FF5E5B?style=for-the-badge&amp;logo=ko-fi&amp;logoColor=white" alt="Support my work on Ko-fi"></a>
-  <a href="https://x.com/devopsfortunato"><img src="https://img.shields.io/badge/X-%40devopsfortunato-000000?style=for-the-badge&amp;logo=x&amp;logoColor=white" alt="Follow @devopsfortunato on X"></a>
+  <a href="https://x.com/Haki0x"><img src="https://img.shields.io/badge/X-%40Haki0x-000000?style=for-the-badge&amp;logo=x&amp;logoColor=white" alt="Follow @Haki0x on X"></a>
 </p>
 
 <p align="center">
@@ -91,7 +91,7 @@ In short: stock OpenWhispr already works with this server for dictation and uplo
 On the GPU server:
 
 ```bash
-git clone https://github.com/devopsfortunato/Rumble-2-Flash-OpenWhispr-DGX-Spark.git
+git clone https://github.com/Haki0x/Rumble-2-Flash-OpenWhispr-DGX-Spark.git
 cd Rumble-2-Flash-OpenWhispr-DGX-Spark
 ./start.sh
 ```
